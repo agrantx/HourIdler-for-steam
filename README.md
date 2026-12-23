@@ -1,11 +1,11 @@
 # HourIdler
 
-Простое окно для накрутки часов в Steam: список игр, таймеры, поиск, автостоп.
+Простое окно для накрутки часов в Steam: список игр, поиск, таймеры, автостоп. Написано на Rust.
 
-Сборка (нужен .NET SDK на Windows): `dotnet build -c Release`
-Результат: `bin/Release/net48/HourIdler.exe`. Перед запуском открой Steam.
+## Запуск
+Скачай архив из Releases, распакуй `HourIdler.exe` и `steam_api64.dll` в одну папку, открой Steam и запусти exe.
 
-Папка `SAM.API` взята из [SteamAchievementManager](https://github.com/gibbed/SteamAchievementManager) (gibbed)
-и **изменена**: синтаксис переписан под старый компилятор, убраны лишние файлы. Лицензия в `SAM.API/LICENSE.txt`.
+## Сборка
+Нужны Rust и Visual Studio Build Tools (C++). Запусти `build.bat`, результат будет в `dist`.
 
 Накрутка часов противоречит духу правил Steam, используй на свой риск.
