@@ -12,7 +12,7 @@ Download `HourIdler.exe` from Releases, open Steam, and run it.
 ### Building
 You'll need Rust and Visual Studio Build Tools (C++). Run `build.bat`; the output will be in `dist`.
 
-
+---
 
 ## Русский
 
