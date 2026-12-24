@@ -1,25 +1,11 @@
-# HourIdler
-
 <img src="logo.png" width="128">
 
-## English
+# HourIdler
 
-A simple app for boosting your Steam playtime: game list, search, timers, and auto-stop. Written in Rust.
+A simple Steam hour idler written in Rust: game list, search, timers, auto-stop, EN/RU, themes, start with Windows, resume on launch.
 
-### Getting Started
-Download `HourIdler.exe` from Releases, open Steam, and run it.
+Download `HourIdler.exe` from Releases, open Steam and run it.
 
-### Building
-You'll need Rust and Visual Studio Build Tools (C++). Run `build.bat`; the output will be in `dist`.
+Build: install Rust and Visual Studio Build Tools (C++), then run `build.bat`.
 
-  
- 
-## Русский
-
-Простое окно для накрутки часов в Steam: список игр, поиск, таймеры, автостоп. Написано на Rust.
-
-### Запуск
-Скачай `HourIdler.exe` из Releases, открой Steam и запусти его.
-
-### Сборка
-Нужны Rust и Visual Studio Build Tools (C++). Запусти `build.bat`, результат будет в `dist`.
+Idling goes against the spirit of Steam rules. Use at your own risk.

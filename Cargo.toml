@@ -1,9 +1,11 @@
 [package]
 name = "HourIdler"
-version = "1.0.0"
+version = "1.3.0"
 edition = "2021"
 
 [dependencies]
 eframe = "0.29"
-steamworks = "0.11"
 winreg = "0.52"
+
+[build-dependencies]
+winresource = "0.1"
